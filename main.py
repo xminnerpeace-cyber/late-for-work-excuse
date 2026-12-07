@@ -1,5 +1,4 @@
-# One Line Only: The Late-for-Work Excuse Contest
-line = "My alarm went off, my cat sat on it, and by the time I negotiated his release, the bus had filed a restraining order."
+line = "Sorry I'm late — I rehearsed this excuse in the lift. Doors opened twice. Both audiences stayed for the ending."
 import os
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
